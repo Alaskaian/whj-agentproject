@@ -1,0 +1,9 @@
+   streamlit
+   langchain==0.1.20
+   langchain-community==0.0.38
+   langchain-openai==0.1.7
+   langchain-experimental==0.0.58
+   openai
+   sqlalchemy
+   pandas
+   tabulate
