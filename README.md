@@ -71,7 +71,7 @@ streamlit run streamlit_agent/chat_with_sql_db.py
 ## 📂 目录结构
 
 ```text
-├── streamlit_agent/
+├── whj_agent1/
 │   ├── chat_with_sql_db.py   # 核心主程序（Streamlit 界面 + DeepSeek Agent 逻辑）
 │   └── Chinook.db            # 内置 SQLite 示例业务数据库
 ├── requirements.txt          # Python 依赖版本锁定文件
